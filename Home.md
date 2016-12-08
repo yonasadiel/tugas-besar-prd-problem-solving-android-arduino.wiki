@@ -15,7 +15,8 @@ Oleh karena itu, kita bisa membuat sistem yang jauh lebih efisien. Apalagi kita 
 6. Breadnoard (optional)
 
 # Kreasi
-![tampilan app](http://imgur.com/KCrvYeX)
+![tampilan app](http://i.imgur.com/KCrvYeX.png)
+
  
 Aplikasi Android ini dibuat untuk sistem digital yang telah disebutkan, yakni e-ngkot. Aplikasi ini memiliki 3 jenis, yakni “ORDER” untuk memesan angkot. Android akan mengirimkan sinyal yang ditangkap arduino lewat bluetooth dan menyalakan lampu yang ada (prototype menggunakan LED). Untuk membayar, cukup tekan “PAY” dan saldo berkurang. Untuk mengisi saldo, tekan “TOPUP” dan memasukkan kode pembayaran.
 
